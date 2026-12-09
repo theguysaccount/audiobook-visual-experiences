@@ -1,0 +1,108 @@
+{
+ "slug": "through-the-looking-glass",
+ "title": "Through the Looking-Glass",
+ "author": "Lewis Carroll",
+ "published": 1871,
+ "illustrator": null,
+ "blurb": "Alice climbs through the mirror into a land laid out like a chessboard, and sets out to become a queen.",
+ "readers": [
+  "Kara Shallenberg (1969-2023)"
+ ],
+ "librivox": {
+  "id": 4157,
+  "url": "https://librivox.org/through-the-looking-glass-by-lewis-carroll-3/",
+  "archive": "https://archive.org/details/looking-glass_1007",
+  "title": "Through the Looking-Glass (version 4)"
+ },
+ "gutenberg": {
+  "id": 12,
+  "url": "https://www.gutenberg.org/ebooks/12"
+ },
+ "duration": 11239.9,
+ "coverage": 0.961,
+ "model": "base.en",
+ "made": "2026-12-09",
+ "sections": [
+  {
+   "n": 1,
+   "title": "Looking-Glass House",
+   "slug": "1-looking-glass-house",
+   "duration": 1135.87,
+   "coverage": 0.962,
+   "words": 3219
+  },
+  {
+   "n": 2,
+   "title": "The Garden of Live Flowers",
+   "slug": "2-the-garden-of-live-flowers",
+   "duration": 1066.94,
+   "coverage": 0.96,
+   "words": 2943
+  },
+  {
+   "n": 3,
+   "title": "Looking-Glass Insects",
+   "slug": "3-looking-glass-insects",
+   "duration": 1120.25,
+   "coverage": 0.967,
+   "words": 2878
+  },
+  {
+   "n": 4,
+   "title": "Tweedledum And Tweedledee",
+   "slug": "4-tweedledum-and-tweedledee",
+   "duration": 1128.98,
+   "coverage": 0.947,
+   "words": 2916
+  },
+  {
+   "n": 5,
+   "title": "Wool and Water",
+   "slug": "5-wool-and-water",
+   "duration": 1115.61,
+   "coverage": 0.981,
+   "words": 3107
+  },
+  {
+   "n": 6,
+   "title": "Humpty Dumpty",
+   "slug": "6-humpty-dumpty",
+   "duration": 1231.72,
+   "coverage": 0.945,
+   "words": 2995
+  },
+  {
+   "n": 7,
+   "title": "The Lion and the Unicorn",
+   "slug": "7-the-lion-and-the-unicorn",
+   "duration": 1014.75,
+   "coverage": 0.96,
+   "words": 2726
+  },
+  {
+   "n": 8,
+   "title": "'It's my own Invention'",
+   "slug": "8-its-my-own-invention",
+   "duration": 1489.73,
+   "coverage": 0.958,
+   "words": 4065
+  },
+  {
+   "n": 9,
+   "title": "Queen Alice",
+   "slug": "9-queen-alice",
+   "duration": 1606.4,
+   "coverage": 0.975,
+   "words": 4045
+  },
+  {
+   "n": 10,
+   "title": "Shaking 11: Waking 12: Which Dreamed It?",
+   "slug": "10-shaking-11-waking-12-which-dreamed-it",
+   "duration": 329.66,
+   "coverage": 0.958,
+   "words": 761
+  }
+ ],
+ "cover": "img/cover.jpg"
+}
